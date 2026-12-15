@@ -2,8 +2,9 @@
 
 A reusable, evidence-based YouTube channel intelligence system. It learns from a channel's own videos and available analytics to identify repeatable patterns in titles, hooks, storytelling, thumbnails, audience interests, and performance.
 
-## First pilot channel: TennisVersee
+## TennisVersee workspace
 
+- **[Open the TennisVersee Title Analyzer](./tennisversee-title-analyzer.html)** — What works, what to avoid, test-next patterns, video evidence, and a quick title checker.
 - Channel: [TennisVersee](https://youtube.com/@tennisverseee)
 - Channel URL supplied by owner: https://youtube.com/@tennisverseee?si=6MWk0gH9jLp4FGL3
 - Handle: @tennisverseee
@@ -50,4 +51,4 @@ The analyzer is designed to be niche-agnostic. TennisVersee is the first pilot, 
 
 ## Current status
 
-This branch establishes the project and registers the TennisVersee channel URL. The supplied video list is an initial observational sample; it is not yet a validated model or a complete channel audit.
+The TennisVersee title tab is an initial working dashboard populated with the sample video results supplied in the project conversation. Its current observations are preliminary; it is not yet a validated model or a complete channel audit.
