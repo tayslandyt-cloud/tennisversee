@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TennisVersee | Title Analyzer</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#131b30;--line:#273653;--muted:#9eacc5;--text:#f4f7ff;--blue:#79a9ff;--green:#67d7a2;--red:#ff8e98;--amber:#f4c66b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:30px 20px 60px}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:8px 0}p{color:var(--muted)}.sub{max-width:760px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 18px}.tab{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:700}.tab[aria-selected=true]{background:#20365d;border-color:var(--blue);color:white}
+.panel{display:none}.panel.active{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.card h2,.card h3{margin:0 0 8px}.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;padding:4px 8px;border-radius:20px;margin-bottom:10px}.good{color:var(--green);background:#12372f}.warn{color:var(--amber);background:#3c3018}.bad{color:var(--red);background:#401f2a}.metric{font-size:26px;font-weight:800}.small{font-size:12px;color:var(--muted)}ul{padding-left:19px;color:#d7e0f2}li{margin:7px 0}
+table{width:100%;border-collapse:collapse;margin-top:14px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}td{font-size:14px}.table-wrap{overflow-x:auto}.title{min-width:300px;font-weight:650}
+input,select{width:100%;background:#0c1426;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:12px;font:inherit}label{display:block;font-weight:700;margin:12px 0 6px}button.action{background:var(--blue);color:#081226;border:0;border-radius:9px;padding:11px 16px;font-weight:800;cursor:pointer;margin-top:12px}.result{margin-top:14px;padding:15px;border:1px solid var(--line);border-radius:10px;background:#0e172a}.foot{border-top:1px solid var(--line);margin-top:26px;padding-top:16px;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">TennisVersee workspace · research desk</div>
+<h1>Title Analyzer</h1>
+<p class="sub">A living record of the title structures to repeat, the habits to avoid, and the next patterns worth testing. The first observations below come from the video results you supplied; they are clues, not proof of causation.</p>
+<nav role="tablist" aria-label="Title analysis sections">
+<button class="tab" role="tab" aria-selected="true" data-tab="works">What works</button>
+<button class="tab" role="tab" aria-selected="false" data-tab="avoid">What to avoid</button>
+<button class="tab" role="tab" aria-selected="false" data-tab="test">Test next</button>
+<button class="tab" role="tab" aria-selected="false" data-tab="library">Video evidence</button>
+<button class="tab" role="tab" aria-selected="false" data-tab="checker">Title checker</button>
+</nav>
+<section class="panel active" id="works" role="tabpanel">
+<div class="grid">
+<article class="card"><span class="tag good">OBSERVED · EARLY SIGNAL</span><h2>Money + status + rivalry</h2><p>A concrete deal or status symbol tied to a recognizable rivalry creates a clear reason to care.</p><div class="metric">19,896</div><div class="small">Views · Coco Gauff / Rolex title</div></article>
+<article class="card"><span class="tag good">OBSERVED · EARLY SIGNAL</span><h2>Power shift + consequence</h2><p>A player takes a meaningful position from a rival, then the title promises consequences.</p><div class="metric">5,533</div><div class="small">Views · Rybakina / Sabalenka No. 1 title</div></article>
+<article class="card"><span class="tag good">HYPOTHESIS</span><h2>Clear reversal</h2><p>“Counted out… then…” gives the viewer a before-and-after story with an outcome.</p><div class="metric">1,058</div><div class="small">Views · Rybakina comeback title</div></article>
+</div>
+<div class="card" style="margin-top:14px"><h3>Reusable title ingredients</h3><ul><li>Use named players when the rivalry or relationship matters.</li><li>Make the stakes concrete: ranking, deal, comeback, accusation, record, or consequence.</li><li>Build a clear tension gap: what changed, who lost control, or why the result matters.</li><li>Promise a story with a payoff—not just a match result.</li></ul></div>
+</section>
+<section class="panel" id="avoid" role="tabpanel">
+<div class="grid">
+<article class="card"><span class="tag warn">CAUTION · NOT A PROVEN LOSER</span><h2>Vague cliffhangers</h2><p>“Then everything changed” can create curiosity, but without a concrete consequence it may feel generic. Use only when the video delivers a specific reveal.</p></article>
+<article class="card"><span class="tag warn">CAUTION · NOT A PROVEN LOSER</span><h2>Unsupported drama</h2><p>Do not imply cheating, conflict, betrayal, or a player’s emotional reaction unless the reporting and video substantiate it.</p></article>
+<article class="card"><span class="tag warn">CAUTION · NOT A PROVEN LOSER</span><h2>Overloaded titles</h2><p>Avoid stacking too many names, claims, and emotional phrases. Keep one central story question.</p></article>
+</div>
+<div class="card" style="margin-top:14px"><h3>What “avoid” means here</h3><p>These are editorial guardrails, not patterns statistically proven to underperform. We will only label a structure a repeatable loser after comparing multiple similar videos at comparable publication ages.</p></div>
+</section>
+<section class="panel" id="test" role="tabpanel">
+<div class="grid">
+<article class="card"><span class="tag">TEST 01</span><h3>Specific power shift</h3><p><b>[Player] took [specific milestone] from [rival] — now [consequence]</b></p><p class="small">Compare against a simpler rivalry title on a similar topic.</p></article>
+<article class="card"><span class="tag">TEST 02</span><h3>Concrete comeback</h3><p><b>[Player] was written off after [setback] — then [specific achievement]</b></p><p class="small">Make the setback and payoff factual and distinctive.</p></article>
+<article class="card"><span class="tag">TEST 03</span><h3>Business meets tennis</h3><p><b>Inside [player]’s [deal / brand move] — and what it means for [stakes]</b></p><p class="small">Test whether the money/status angle works beyond the standout example.</p></article>
+</div>
+</section>
+<section class="panel" id="library" role="tabpanel">
+<p>Initial sample from the supplied channel data. Views are raw totals, not age-normalized performance.</p>
+<div class="table-wrap"><table><thead><tr><th>Title</th><th>Views</th><th>Initial read</th><th>Evidence status</th></tr></thead><tbody>
+<tr><td class="title">Coco Gauff’s $1,000,000 Rolex Deal Sent Aryna Sabalenka Over the Edge</td><td>19,896</td><td>Money, status, rivalry</td><td><span class="tag good">OBSERVED</span></td></tr>
+<tr><td class="title">Elena Rybakina Took Sabalenka’s No. 1 Spot... Then Everything Changed 😳</td><td>5,533</td><td>Power shift, consequence, curiosity</td><td><span class="tag good">OBSERVED</span></td></tr>
+<tr><td class="title">Rybakina Broke Sabalenka’s Dominance — Now Sabalenka Has a Problem</td><td>1,408</td><td>Rivalry, dominance challenge</td><td><span class="tag">HYPOTHESIS</span></td></tr>
+<tr><td class="title">Belinda’s CHEATING ACCUSATION BACKFIRES Against Coco Gauff!</td><td>1,158</td><td>Controversy, reversal</td><td><span class="tag">HYPOTHESIS</span></td></tr>
+<tr><td class="title">Rybakina Was Counted Out… Then She Won the US Open 😳</td><td>1,058</td><td>Underdog, comeback, payoff</td><td><span class="tag">HYPOTHESIS</span></td></tr>
+</tbody></table></div>
+</section>
+<section class="panel" id="checker" role="tabpanel">
+<div class="card"><h2>Quick title check</h2><p>Use this as an editorial checklist—not a performance prediction. It does not have enough data to forecast views or CTR.</p>
+<label for="candidate">Paste a proposed title</label><input id="candidate" placeholder="Example: How [player] changed the rivalry...">
+<label for="story">What is the real story?</label><input id="story" placeholder="The specific event, evidence, stakes, and payoff">
+<button class="action" id="check">Check title structure</button><div class="result" id="feedback" aria-live="polite">Your checklist will appear here.</div></div>
+</section>
+<div class="foot">Evidence standard: OBSERVED = present in supplied data; HYPOTHESIS = plausible explanation to test; UNTESTED = not yet compared. Upgrade this library as new uploads and comparable analytics arrive. Private impressions, CTR, retention, and watch time are not included unless supplied through an authorized analytics source.</div>
+</main>
+<script>
+const tabs=[...document.querySelectorAll('.tab')],panels=[...document.querySelectorAll('.panel')];
+tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected',String(x===b)));panels.forEach(p=>p.classList.toggle('active',p.id===b.dataset.tab));}));
+document.getElementById('check').addEventListener('click',()=>{
+ const t=document.getElementById('candidate').value.trim(),s=document.getElementById('story').value.trim();
+ if(!t){document.getElementById('feedback').textContent='Add a proposed title first.';return;}
+ const checks=[
+ ['Specific player or subject',/\b[A-Z][a-z]+\b/.test(t)],
+ ['Clear stakes or change',/\$|No\.?\s?\d|title|rank|deal|record|comeback|injur|final|domin|problem|backfires|wins|beat|return/i.test(t)],
+ ['Curiosity or tension',/—|…|\?|then|but|until|after|before|over the edge|problem|backfires/i.test(t)],
+ ['One central story',t.length<=90],
+ ['Story substantiated',s.length>20]
+ ];
+ const score=checks.filter(x=>x[1]).length;
+ document.getElementById('feedback').innerHTML='<b>'+score+'/5 editorial checks passed</b><ul>'+checks.map(x=>'<li>'+(x[1]?'✓ ':'○ ')+x[0]+'</li>').join('')+'</ul><p class="small">This is a writing checklist, not a prediction of views. Verify every factual or emotional claim against the source material.</p>';
+});
+</script>
+</body></html>
