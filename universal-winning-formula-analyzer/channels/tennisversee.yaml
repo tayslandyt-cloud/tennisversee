@@ -1,0 +1,47 @@
+# TennisVersee channel configuration
+# Public channel identity only. Never store API keys, tokens, or private analytics here.
+
+channel_name: "TennisVersee"
+channel_handle: "@tennisverseee"
+channel_url: "https://youtube.com/@tennisverseee"
+owner_supplied_url: "https://youtube.com/@tennisverseee?si=6MWk0gH9jLp4FGL3"
+pilot_channel: true
+
+analysis_scope:
+  formats:
+    - long_form
+    - shorts
+    - livestreams
+  ingredients:
+    - title_structure
+    - thumbnail_text
+    - thumbnail_visual_composition
+    - opening_hook
+    - storytelling_mechanism
+    - channel_identity_pillar
+    - title_thumbnail_packaging
+    - performance
+
+evidence_policy:
+  finding_labels:
+    - OBSERVED
+    - HYPOTHESIS
+    - UNTESTED
+  compare_by:
+    - format
+    - publication_age
+    - topic
+    - publishing_period
+  private_analytics_required_for:
+    - impressions
+    - click_through_rate
+    - average_view_duration
+    - audience_retention
+    - watch_time
+    - subscriber_gains
+  never_infer_causation_from_views_alone: true
+
+notes:
+  - "TennisVersee is the first pilot for a niche-agnostic analyzer."
+  - "Channel-specific identity belongs here; reusable analysis logic belongs in the universal analyzer."
+  - "Do not treat the supplied initial video sample as a complete or statistically validated dataset."
