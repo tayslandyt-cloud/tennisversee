@@ -34,6 +34,8 @@ Adapt all people, objects, colors, headline wording, and emotional tone to the a
 - Chosen subject treatment (provisional 1–3):
 - Chosen background treatment (provisional 1–4):
 - Chosen right-frame character treatment (provisional 1–4):
+- Chosen outfit pillar (provisional 1–4):
+- Chosen facial-expression pillar (provisional 1–4):
 
 ## Keep vs. change
 **Keep:** 16:9 hierarchy; oversized readable portraits; left/right story contrast; central story symbol; strong right-side frame; bold lower text banner; dark cinematic depth; sharp separation; concise mobile-first wording.
