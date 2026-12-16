@@ -8,10 +8,10 @@ This folder records the supplied reference thumbnail's visual style and turns it
 
 ## How to use
 1. Start with the actual video title, topic, or script summary.
-2. Choose one option from each relevant pillar group; do not stack every option into one thumbnail.
-3. Keep the proven visual grammar (strong split-screen story, large faces, central symbol, directional cue, bold bottom text band).
-4. Change the people, expressions, story evidence, background, and wording to fit the new video.
-5. Check factual accuracy, rights to images, mobile readability, and whether the title and thumbnail make one truthful promise.
+2. Choose only the pillar options that fit the story; do not stack every option into one thumbnail.\n3. Apply the anti-clutter rule: one main idea, 2–4 headline words (or no text), normally 1–2 characters, and never more than 3 characters. Use up to two supporting visuals only when they help explain the story.
+4. Keep the proven visual grammar (strong split-screen story, large faces, central symbol, directional cue, bold bottom text band).
+5. Change the people, expressions, story evidence, background, and wording to fit the new video.
+6. Check factual accuracy, rights to images, mobile readability, and whether the title and thumbnail make one truthful promise.
 
 ## Important distinction
 The four text pillars are already documented in the channel's thumbnail guidelines. The supplied image supports a reference-style breakdown, but it does not establish the creator's original numbered lists for text colors, subjects, backgrounds, right-frame character treatments, outfits, or facial expressions. Those groups are therefore marked **provisional working options** in the pillar file so they can be edited rather than mistaken for previously approved rules.
