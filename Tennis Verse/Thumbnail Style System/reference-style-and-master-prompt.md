@@ -22,11 +22,49 @@ Use a large, rough-edged white banner across the lower portion, with short black
 
 Adapt all people, objects, colors, headline wording, and emotional tone to the actual story. Do not reuse the exact reference image, copy its specific people or arrangement mechanically, invent a ranking change, imply a confrontation, fabricate an expression, or add a directional arrow unless the relationship is factually supported. Use only creator-owned, licensed, or otherwise permitted assets.
 
+
+## Anti-clutter rules — mandatory for every thumbnail
+The concept generator, not a fixed template, decides how many people and visual elements the idea actually needs. A thumbnail must communicate one clear story in about one second. More elements do not automatically make it stronger.
+
+### Text limit
+- Aim for **2–4 words total** in the main thumbnail headline.
+- Use one headline only. Do not add multiple competing phrases, captions, or sentences.
+- A small “BREAKING” or category tag is optional and counts as extra text; use it only when it adds essential context. If it makes the design crowded, remove it.
+- Prefer no text when the visual alone communicates the story clearly.
+- Never shrink the words to squeeze in extra copy; shorten the phrase instead.
+
+### Subject and character count — choose dynamically
+- **1 main subject** is the default when one person, object, or visual can tell the story clearly.
+- **2 subjects** are appropriate when the story depends on a comparison, rivalry, relationship, reaction, or before/after contrast.
+- **3 characters maximum** may be used only when all three are essential to understanding the story (for example, a genuine three-person development). Keep one clearly dominant and the others secondary.
+- Do not add a second or third person just to fill empty space or imitate the reference layout.
+- Count every visible person as a character, including small background figures, silhouettes, and cut-outs. Avoid incidental crowd faces that compete with the main subjects.
+- Objects, trophies, scoreboards, arrows, and symbols are supporting visuals, not characters. Keep supporting visuals to **one or two meaningful elements** beyond the subjects.
+
+### Visual simplicity and hierarchy
+1. One central story idea.
+2. One dominant focal subject or focal group.
+3. Up to two supporting visual elements, only if they clarify the story.
+4. One short headline of 2–4 words, if needed.
+5. A clean background with enough negative space for separation and readability.
+
+Use the smallest number of subjects, characters, props, labels, arrows, frames, and effects that fully communicates the idea. Do not use several arrows, circles, badges, trophies, symbols, or decorative effects at once. If an element does not help the viewer understand the story or feel the intended emotion, remove it.
+
+### Generator decision rule
+Before writing the thumbnail blueprint, decide and state:
+- Number of main subjects: 1, 2, or (only when necessary) 3.
+- Total visible characters: normally 1–2; never more than 3.
+- Number of supporting visual elements: 0–2.
+- Headline: 2–4 words or NO TEXT.
+- Which single element is the focal point.
+
+Explain briefly why that number of people is necessary for this specific story. Do not default to two portraits or a split-screen if a simpler composition is stronger.
+
 ## Inputs to fill in for each video
 - Video title:
 - Video topic / script facts:
 - Main story and verified outcome:
-- Main player / subject:
+- Main player / subject:\n- Number of main subjects selected (1–3, based on the idea):\n- Total visible characters selected (1–3 maximum):\n- Supporting visual elements (0–2):\n- Headline length (2–4 words or NO TEXT):\n- Single focal point:
 - Secondary or reaction-frame player:
 - Central story symbol:
 - Chosen text pillar (1–4) or NO TEXT:
