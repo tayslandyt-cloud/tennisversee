@@ -69,7 +69,39 @@ Choose the expression that accurately reflects the story and the available photo
 
 Keep/change: keep expressions large and legible at mobile size; change the selected expression to fit the specific story. Never manufacture facial emotion, alter a face to suggest a reaction, or use a photograph from an unrelated moment as proof of how someone felt.
 
-## 8. Reference image's observed combination
+
+## 10. Anti-clutter rules — mandatory design standard
+The number of people, words, and graphic elements must be chosen for the specific story. Never fill the canvas just because there is room.
+
+### Text amount
+- Main thumbnail headline: **2–4 words total** as the normal rule.
+- Use one headline, not several competing text blocks.
+- An optional small category tag (such as “BREAKING”) is allowed only when it adds essential context; remove it if the thumbnail feels crowded.
+- Choose **NO TEXT** if the image tells the story more clearly without words.
+- Shorten the phrase rather than making it tiny.
+
+### Subjects and characters
+- **1 subject / character:** preferred when one person, object, or visual idea tells the story.
+- **2 subjects / characters:** use when comparison, rivalry, reaction, relationship, or contrast is essential to the story.
+- **3 characters maximum:** use only when all three are necessary to understand the story. Make one dominant and the others clearly secondary.
+- The generator chooses the count based on the concept; two portraits are not mandatory just because the reference has two.
+- Count every visible person, including background people and silhouettes, toward the character limit. Avoid unnecessary crowd faces.
+
+### Supporting elements
+- Use **0–2** supporting visual elements, such as a trophy, scoreboard, ranking symbol, or arrow.
+- A central story symbol can be one of those supporting elements.
+- Do not add multiple arrows, circles, labels, badges, trophies, or effects unless each one is essential.
+
+### Required visual hierarchy
+1. One story idea.
+2. One dominant focal subject or focal group.
+3. Up to two supporting elements.
+4. One short headline (2–4 words) or no text.
+5. A simple background with clear separation and negative space.
+
+**Decision rule:** Before designing, decide the exact number of main subjects, total visible characters, supporting elements, and headline words. Briefly explain why those choices suit the story. If removing an element makes the idea clearer without losing meaning, remove it.
+
+## 11. Reference image's observed combination
 - Text pillar: **Power Shift** / **Unexpected Consequence** feel; the phrase “SHE TOOK EVERYTHING” is a broad consequence hook. Use only if the video's facts support it.
 - Text treatment: white lower banner + black distressed lettering + red accent.
 - Subjects: lead player left, reaction/consequence player right.
@@ -81,7 +113,7 @@ Keep/change: keep expressions large and legible at mobile size; change the selec
 
 This is a description of the supplied example, not proof that every future thumbnail should use the same text or layout.
 
-## 9. Simple selection rule
+## 12. Simple selection rule
 For each upload, pick:
 - 1 text pillar (or no text)
 - 1 text-color treatment
