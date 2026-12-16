@@ -2,17 +2,19 @@
 
 A beginner-friendly workspace for improving the TennisVersee YouTube channel.
 
-## Inside this folder
+## Main workspace
 
-- [Working Ingredients](Working%20Ingredients/README.md) — repeatable elements supported by the current evidence.
-- [Fails & Fixes](Fails%20%26%20Fixes/README.md) — problems to investigate, practical fixes, and tests.
+- [Channel Identity Hub](Channel%20Identity/README.md) — the organized home for the brand identity, prompts, working ingredients, fails & fixes, and thumbnail system.
+- [Working Ingredients](Working%20Ingredients/README.md) — original working log retained.
+- [Fails & Fixes](Fails%20%26%20Fixes/README.md) — original improvement log retained.
+- [Thumbnail Style System](Thumbnail%20Style%20System/README.md) — original prompt and pillar folder retained.
 
-## How to use this folder
-
-1. Add each new video's title, script, thumbnail idea, and analytics.
-2. Record what worked and what did not.
-3. Change one major element at a time where possible.
-4. Compare results across several uploads before deciding a content pillar has failed.
+## How to use
+1. Use the Channel Identity Hub as the main starting point.
+2. Keep the brand identity and prompts consistent; change the story-specific creative details for each upload.
+3. Add new evidence to Working Ingredients and Fails & Fixes.
+4. Change one major element at a time where possible.
+5. Compare results across several uploads before deciding a content pillar has failed.
 
 ## Current case study: Rybakina video
 
