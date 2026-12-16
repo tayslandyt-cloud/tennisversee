@@ -5,6 +5,7 @@ This folder records the supplied reference thumbnail's visual style and turns it
 ## Files
 - [Reference Style + Master Prompt](./reference-style-and-master-prompt.md) — the reusable prompt to create a thumbnail blueprint in this style.
 - [Pillar System](./pillar-system.md) — the numbered choices and the keep/change rules.
+- [Henry Patten — Doubles Prize-Money Cut Case Study](./henry-patten-doubles-cut-case-study.md) — full breakdown of the cleaner left-side-player demo, composition, palette, text, reusable prompt, accuracy safeguards, and pre-publish checklist.
 
 ## How to use
 1. Start with the actual video title, topic, or script summary.
