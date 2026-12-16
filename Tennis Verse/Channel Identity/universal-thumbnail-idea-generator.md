@@ -33,7 +33,7 @@ For each title/topic, develop a fresh, story-specific:
 Do not automatically reuse the previous video's background, subject arrangement, supporting objects, or visual hook. If prior thumbnails are available, compare them for repetition. If they are not available, do not claim to have reviewed them.
 
 ## The four TennisVersee thumbnail text pillars
-Choose the **one** pillar that best expresses the story. Do not force all four into one thumbnail. Keep text short—normally 2–5 words—and make it complement the title rather than repeat it.
+Choose the **one** pillar that best expresses the story. Do not force all four into one thumbnail. Keep text short—normally 2–4 words—and make it complement the title rather than repeat it.
 
 1. **Reaction (Primary):** Show the emotional consequence or response. Examples: “SHE SNAPPED”, “NOT HAPPY”, “SHE RESPONDED”.
 2. **Power Shift:** Signal a change in status, hierarchy, or momentum. Examples: “NEW QUEEN?”, “SHE’S TAKING OVER”, “POWER SHIFT”.
@@ -50,6 +50,14 @@ Match the visible expression and body language to the actual story:
 - Heartbreak/disappointment: genuine setback or loss.
 
 Never invent a facial expression, confrontation, quote, or reaction. Do not use a random dramatic face unrelated to the story.
+
+
+## Anti-clutter rules
+- Use one main headline of **2–4 words**, or recommend **NO TEXT**.
+- Usually use 1–2 visible characters; use 3 only when every person is essential to the story. One subject is the default when it tells the story clearly.
+- Use 0–2 supporting visual elements. Remove anything that does not clarify the story.
+- Decide the number of subjects and characters based on the actual video idea; do not automatically use two portraits.
+- Keep one dominant focal point and enough negative space for mobile readability.
 
 ## Required output — use this exact structure
 
@@ -77,7 +85,7 @@ Describe direction, intensity, atmosphere, and contrast.
 Apply TennisVersee’s established neon yellow and midnight/deep navy identity. Explain how the colors work with the new scene without changing the brand palette.
 
 **Thumbnail Text:**  
-Recommend one short phrase (approximately 2–5 words), identify which of the four text pillars it uses, and explain why it complements the title. If text is unnecessary, explicitly say **NO TEXT**.
+Recommend one short phrase (2–4 words), identify which of the four text pillars it uses, and explain why it complements the title. If text is unnecessary, explicitly say **NO TEXT**.
 
 **Text Styling:**  
 Use the established channel typography and treatment. Describe size, weight, contrast, outline/shadow if needed, and placement within the existing template. Keep it readable on mobile.
