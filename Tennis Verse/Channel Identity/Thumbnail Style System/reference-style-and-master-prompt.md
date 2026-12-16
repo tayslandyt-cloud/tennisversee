@@ -64,7 +64,12 @@ Explain briefly why that number of people is necessary for this specific story. 
 - Video title:
 - Video topic / script facts:
 - Main story and verified outcome:
-- Main player / subject:\n- Number of main subjects selected (1–3, based on the idea):\n- Total visible characters selected (1–3 maximum):\n- Supporting visual elements (0–2):\n- Headline length (2–4 words or NO TEXT):\n- Single focal point:
+- Main player / subject:
+- Number of main subjects selected (1–3, based on the idea):
+- Total visible characters selected (1–3 maximum):
+- Supporting visual elements (0–2):
+- Headline length (2–4 words or NO TEXT):
+- Single focal point:
 - Secondary or reaction-frame player:
 - Central story symbol:
 - Chosen text pillar (1–4) or NO TEXT:
