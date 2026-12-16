@@ -48,21 +48,46 @@ In the reference, the right-hand player is isolated inside a bright rectangular 
 
 Keep/change: preserve the clear right-side frame and visual separation if the two-panel composition suits the story. Change the character, crop, pose, and frame treatment as needed. Do not force a second person into a one-subject story.
 
-## 6. Reference image's observed combination
+
+## 6. Outfit pillars (provisional working options)
+The supplied reference shows tennis players in recognizable on-court apparel. These four outfit directions are practical options inferred from that reference, not a recovered pre-existing approved list. Use real, context-appropriate clothing from permitted source images; do not digitally invent sponsor logos or team affiliations.
+
+1. **Match-Day Tennis Kit:** authentic tournament or match outfit; best for match results, rivalries, and on-court stories.
+2. **Practice / Training Outfit:** warm-up jacket, training top, or practice kit; best for preparation, form, comeback, and behind-the-scenes stories.
+3. **Press / Formal Appearance:** press-conference, media-day, or event attire; best for statements, announcements, controversies, and off-court developments.
+4. **Signature Player Look:** a recognizable outfit or color combination associated with the player's actual appearance in the relevant source material; best when visual recognition helps identify the subject.
+
+Keep/change: keep clothing believable for the real setting and player; change the outfit choice to match the story context. Do not use a dramatic outfit simply because it looks more clickable, and do not imply a tournament or sponsor connection that is not real.
+
+## 7. Facial-expression pillars (provisional working options)
+Choose the expression that accurately reflects the story and the available photograph. These are visual directions, not permission to fabricate or edit a person's emotion.
+
+1. **Calm Confidence:** composed, assured, or quietly determined; useful for a rise in status, achievement, or a strong position.
+2. **Intense Focus:** concentrated, competitive, or serious; useful for match pressure, preparation, and high-stakes moments.
+3. **Shock / Surprise:** visibly surprised or stunned; use only when the source image genuinely shows that reaction and the story supports it.
+4. **Frustration / Disappointment:** visibly frustrated, upset, or disappointed; use only when the real image and reporting support that interpretation.
+
+Keep/change: keep expressions large and legible at mobile size; change the selected expression to fit the specific story. Never manufacture facial emotion, alter a face to suggest a reaction, or use a photograph from an unrelated moment as proof of how someone felt.
+
+## 8. Reference image's observed combination
 - Text pillar: **Power Shift** / **Unexpected Consequence** feel; the phrase “SHE TOOK EVERYTHING” is a broad consequence hook. Use only if the video's facts support it.
 - Text treatment: white lower banner + black distressed lettering + red accent.
 - Subjects: lead player left, reaction/consequence player right.
+- Outfit direction: match-day tennis kit.
+- Facial-expression direction: composed/confident lead portrait on the left; tense/disappointed-looking portrait on the right. Treat this only as a description of the visible photographs, not proof of the players' actual emotions.
 - Background: dark cinematic tennis setting + central gold No. 1 trophy/status symbol.
-- Right frame: close-up reaction portrait in a bright rectangular border.
+- Right frame: close-up portrait in a bright rectangular border.
 - Supporting device: curved red arrow from left toward right.
 
 This is a description of the supplied example, not proof that every future thumbnail should use the same text or layout.
 
-## 7. Simple selection rule
+## 9. Simple selection rule
 For each upload, pick:
 - 1 text pillar (or no text)
 - 1 text-color treatment
 - 1 subject treatment
+- 1 outfit pillar
+- 1 facial-expression pillar
 - 1 background treatment
 - 1 right-frame character treatment (or omit right frame)
 
