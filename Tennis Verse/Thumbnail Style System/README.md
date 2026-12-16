@@ -14,4 +14,4 @@ This folder records the supplied reference thumbnail's visual style and turns it
 5. Check factual accuracy, rights to images, mobile readability, and whether the title and thumbnail make one truthful promise.
 
 ## Important distinction
-The four text pillars are already documented in the channel's thumbnail guidelines. The supplied image supports a reference-style breakdown, but it does not establish the creator's original numbered lists for text colors, subjects, backgrounds, or right-frame character treatments. Those groups are therefore marked **provisional working options** in the pillar file so they can be edited rather than mistaken for previously approved rules.
+The four text pillars are already documented in the channel's thumbnail guidelines. The supplied image supports a reference-style breakdown, but it does not establish the creator's original numbered lists for text colors, subjects, backgrounds, right-frame character treatments, outfits, or facial expressions. Those groups are therefore marked **provisional working options** in the pillar file so they can be edited rather than mistaken for previously approved rules.
