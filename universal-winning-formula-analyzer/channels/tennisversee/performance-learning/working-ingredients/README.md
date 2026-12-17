@@ -39,3 +39,4 @@ _No pattern is confirmed yet in this log. Add one only after repeated evidence._
 
 - Specific stakes and a named consequence may make tennis stories easier to understand quickly.
 - A title should create one strong unanswered question rather than stack several unrelated claims.
+- **Hook test: decision + 2–3 relevant tension points + one unanswered question.** The Coco Gauff withdrawal video paired this structure with 71% audience retention at approximately 0:30 (YouTube Studio marked it above typical). This is promising single-video evidence, not a confirmed rule. See [the full review](2026-12-17-coco-gauff-controversy-withdrawal.md).
