@@ -32,6 +32,17 @@ Choose the one pillar that best fits the story. Do not force all four into one t
 
 These are creative prompts, not factual claims. Use only wording supported by the story. Recommend **NO TEXT** when text adds no value.
 
+
+## The four background color pillars
+Match the background's supporting color to the selected text pillar. These are **story accents**, not four new channel identities: keep midnight/deep navy as the dominant canvas, retain neon tennis yellow (`#CCFF00`) as the signature brand accent, and use the pillar color as a controlled gradient, rim light, arena glow, or background wash. Avoid flat, fully saturated backgrounds.
+
+1. **Reaction — Crimson / emotional heat:** deep crimson `#7F1D1D` with a restrained brighter red glow `#EF4444`. Use for visible frustration, emotional reaction, pressure, or disappointment.
+2. **Power Shift — Electric blue / authority:** deep blue `#1D4ED8` with supporting blue `#3B82F6`. Use for rankings, changing hierarchy, dominance, momentum, or a new champion.
+3. **Conflict Tension — Violet / rivalry:** deep violet `#581C87` with a restrained purple highlight `#A855F7`. Use for genuine rivalry, friction, opposing sides, or unresolved tension. Add red only when the story supports a heated confrontation.
+4. **Unexpected Consequence — Amber / revelation:** dark amber `#78350F` with a controlled gold highlight `#F59E0B`. Use for surprising developments, costly decisions, twists, or consequences coming to light.
+
+**Selection rules:** choose only the color pillar that matches the story's primary emotional angle; do not combine all four. Keep the player's face and text highly readable, preserve the established template and logo placement, and never let the color imply anger, conflict, danger, or a result that the reporting does not support. If the story does not fit a pillar clearly, use the standard navy background with the neon-yellow brand accent.
+
 ## Emotion hierarchy
 - **Anger:** confrontation, frustration, visible tension.
 - **Shock:** unexpected result, surprise, revelation.
