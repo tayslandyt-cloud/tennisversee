@@ -18,6 +18,10 @@ KineticSkyy investigates the business, engineering, corporate decisions and geop
 - [KineticSkyy Documentary Script Rulebook](./Script%20Development/KineticSkyy%20Documentary%20Script%20Rulebook.md)
 - [Tayreese Learning & Performance System](./Performance%20Tracking/Tayreese%20Learning%20%26%20Performance%20System.md)
 
+## Research libraries
+
+- [Competitor Thumbnail Research](./Competitor%20Thumbnail%20Research/2026-12-18%20-%20JetScribe%20C919%20Thumbnail%20Breakdown.md) — first competitor visual breakdown, reusable ingredients, avoid list, original KineticSkyy directions, and evidence status.
+
 ## Folder map
 
 ```text
@@ -29,8 +33,10 @@ KineticSkyy/
 │   └── Editorial Voice & Research Standards.md
 ├── Script Development/
 │   └── KineticSkyy Documentary Script Rulebook.md
-└── Performance Tracking/
-    └── Tayreese Learning & Performance System.md
+├── Performance Tracking/
+│   └── Tayreese Learning & Performance System.md
+└── Competitor Thumbnail Research/
+    └── 2026-12-18 - JetScribe C919 Thumbnail Breakdown.md
 ```
 
 This is the identity foundation. Research logs, idea banks, thumbnail systems, production templates and video-by-video reports should be added as they are built and supported by actual channel research or performance evidence. Do not create empty documents just to fill folders.
