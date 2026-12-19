@@ -265,3 +265,18 @@ Video topic / verified story facts: [FACTS]
 Competitor reference (optional): [REFERENCE]
 
 Analyze the story and select the best thumbnail composition and visual pillars from the saved rules. Keep the established TennisVersee template style and red/white headline identity over a suitable deep navy/tennis-blue setting, but change the people, wording, evidence, background details, and composition as the specific story requires. Do not force split-screen or any decorative element. Choose the headline (2–4 words or NO TEXT), subject count (1–3 maximum), focal point, text-color treatment, typography, framing, background, and supporting visuals. Study any competitor reference without copying it. Keep the thumbnail clean, original, accurate, and easy to understand on mobile. Briefly explain the selected ingredients and why they fit the story.
+
+
+## 14. 30–40 video template commitment — do not switch early
+
+**Commit to this left-player / right-headline template and its red-and-white text with thick black letter strokes for approximately 30–40 published videos before considering a major template change.** This is the default testing window, not a promise of performance.
+
+During those 30–40 uploads:
+- Keep the recognizable template grammar and headline treatment consistent.
+- Make only story-specific adjustments: player, expression, crop, exact headline, white/red word allocation, background clue, and small layout refinements.
+- Do not abandon the template after only 3, 5, or 10 uploads because of ordinary variation in performance.
+- Track impressions and click-through rate (CTR), and compare results with the channel's own videos at similar ages and traffic contexts.
+- Note which specific ingredients vary and which remain constant; do not attribute a performance change to one element without evidence.
+- Keep factual accuracy, readability, and audience trust as non-negotiable requirements.
+
+After approximately 30–40 videos, review the overall evidence. Change the core template only if repeated performance data and clear creative reasons support a change. If the template is working, keep it. If a specific element is weak, test a focused adjustment rather than replacing the whole identity. A major change should be a deliberate decision based on accumulated evidence, not a reaction to one upload.
