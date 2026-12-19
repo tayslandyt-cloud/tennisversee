@@ -86,3 +86,20 @@ VIDEO-SPECIFIC INPUTS:
 - [ ] Thumbnail remains readable at small mobile size.
 - [ ] No unnecessary arrows, circles, extra subjects, or decorations.
 - [ ] Title and thumbnail create curiosity without misleading viewers.
+
+
+## 30–40 video commitment — keep this template before switching
+
+Use this exact visual template as the default for approximately **30–40 published TennisVersee videos before considering a major template change**. Do not switch to a different overall thumbnail style after only a handful of uploads.
+
+Across the testing window, keep the core identity stable:
+- Player / main subject on the left when the story supports this layout.
+- Large headline on the right when the layout fits.
+- Deep blue / navy tennis setting.
+- Bold uppercase typography.
+- White and vivid red letter fills.
+- Thick black stroke around every white and red headline letter.
+
+Change only what the individual story requires: the player, authentic pose/expression, crop, headline wording, which words are red or white, and the relevant background/story clue. Small refinements are allowed, but do not replace the core template just because one or two thumbnails underperform.
+
+Track CTR and impressions across the run and compare videos in context. After 30–40 uploads, review the accumulated evidence before deciding whether to keep, refine, or replace the template. If one ingredient appears weak, test that ingredient first rather than throwing away the entire visual identity. The 30–40 video window is a testing discipline, not a guarantee of results.
