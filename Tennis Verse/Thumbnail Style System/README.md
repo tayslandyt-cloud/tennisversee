@@ -3,6 +3,7 @@
 This folder records the supplied reference thumbnail's visual style and turns it into a repeatable prompt system. It sits alongside the existing TennisVersee brand guide; it does **not** silently replace the channel's established neon-yellow/navy identity.
 
 ## Files
+- [Master Thumbnail Rules & Reusable Template SOP](./master-thumbnail-rules-checklist.md) — the full master checklist, keep/change template rule, split-screen pillars, avoidance rules, quality control, outlier learning, and creator/assistant workflow.
 - [Reference Style + Master Prompt](./reference-style-and-master-prompt.md) — the reusable prompt to create a thumbnail blueprint in this style.
 - [Pillar System](./pillar-system.md) — the numbered choices and the keep/change rules.
 - [Henry Patten — Doubles Prize-Money Cut Case Study](./henry-patten-doubles-cut-case-study.md) — full breakdown of the cleaner left-side-player demo, composition, palette, text, reusable prompt, accuracy safeguards, and pre-publish checklist.
