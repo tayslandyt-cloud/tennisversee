@@ -280,3 +280,29 @@ During those 30–40 uploads:
 - Keep factual accuracy, readability, and audience trust as non-negotiable requirements.
 
 After approximately 30–40 videos, review the overall evidence. Change the core template only if repeated performance data and clear creative reasons support a change. If the template is working, keep it. If a specific element is weak, test a focused adjustment rather than replacing the whole identity. A major change should be a deliberate decision based on accumulated evidence, not a reaction to one upload.
+
+
+## 15. CTR evaluation targets — when to keep or review the template
+
+Use the following as **TennisVersee working guidelines**, not guaranteed YouTube benchmarks or automatic pass/fail rules:
+
+| Impressions CTR | Working interpretation | What we do |
+|---|---|---|
+| **Below 3%** | Needs a closer look, especially if it stays low after meaningful reach | Review title, topic fit, thumbnail clarity, and traffic sources. Do not immediately replace the whole template. |
+| **3–5%** | Usable / middle range | Keep the template if this is normal for the channel and retention is healthy. Look for focused improvements. |
+| **5–8%** | Our target zone | Keep using the template. Compare against TennisVersee's own videos and monitor impressions and watch time. |
+| **Above 8%** | Strong click appeal | Keep the successful ingredients, but check whether impressions are still expanding and viewers are staying. A high CTR on a small, loyal audience is not proof by itself. |
+
+### Decision rules
+- Our practical goal is to have the template's videos regularly land around **5–8% impressions CTR**, while improving against the channel's own long-form baseline.
+- Do not switch templates because one video is below 5%. Look at a pattern across multiple uploads and compare videos at similar ages and with similar traffic sources.
+- Do not declare the template a winner from CTR alone. Check average view duration / audience retention, watch time, impressions, and whether the video continues reaching new viewers.
+- A CTR drop can happen as YouTube expands a video's reach to broader audiences. If impressions and watch time are growing, a lower CTR may still be healthy.
+- Review CTR only after the video has accumulated meaningful impressions; avoid reacting to tiny early samples. YouTube does not prescribe one universal minimum impression count.
+- Compare Browse, Suggested, and Search separately where possible because traffic-source mix changes CTR.
+- After the 30–40 video test window, keep the template if its overall CTR and viewer-response pattern is competitive with or better than the channel's own baseline. If results are mixed, refine one ingredient at a time before considering a full redesign.
+- Never use misleading clickbait to force a higher CTR.
+
+YouTube notes that half of channels and videos have an impressions CTR in the 2–10% range, and that CTR varies by audience, content, and traffic source. Its guidance is to compare performance over time, wait for substantial impressions, and interpret CTR alongside reach and viewer response. Official reference: https://support.google.com/youtubecreatorstudio/answer/7628154
+
+**Our simple rule:** Aim for 5–8%, but keep the template based on the 30–40 video evidence—not one CTR number or one upload.
