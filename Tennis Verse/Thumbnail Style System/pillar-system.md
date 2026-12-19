@@ -10,14 +10,15 @@ Choose one best fit. These are the four pillars already documented in `channel-i
 
 Rule: one pillar per thumbnail; 2–5 words is the normal target; no text if the image communicates better. Wording must be supported by the video.
 
-## 2. Thumbnail text-color pillars (provisional working options)
-The source image shows a white banner, black headline lettering, and red accent. These are visual treatments inferred from this one reference—not an existing approved TennisVersee color-pillar list.
+## 2. Thumbnail text-color pillars (red + white treatments)
 
-1. **White + Black Contrast:** white text panel / banner with heavy black lettering. Best for maximum headline readability.
-2. **Red Alert Accent:** red label, underline, or small highlight paired with white/black. Use “BREAKING” only for genuinely timely news.
-3. **Gold Status Accent:** gold or warm metallic highlight for rankings, trophies, titles, or achievement stakes; keep the main wording high contrast.
+The approved working text colors for this thumbnail treatment are **bright white and vivid red**, used over the established deep navy-blue background. Keep thick black outlines and dark shadows where needed for mobile readability. These are text treatments; they do not replace the channel's broader brand palette or require every thumbnail to use the same layout.
 
-Keep/change: preserve the strong contrast and clear text hierarchy; change the accent to fit the story. The channel's established brand palette remains neon tennis yellow (#CCFF00) and midnight/deep navy unless the creator deliberately approves a different brand treatment. Do not treat the reference's red/gold as a permanent brand-color change.
+1. **White–Red–White Stack (Primary):** arrange the headline in three visual lines or groups: first phrase in white, key emotional or story phrase in bright red, and final phrase in white. Example: “THE OTHER” (white) / “SIDE OF” (red) / “TENNIS” (white). Add a red underline beneath the final white phrase when it strengthens the headline.
+2. **White Headline + Red Emphasis:** keep most headline wording white and use red for the single most important word or short phrase. A red underline may reinforce the emphasis. Best when the headline has one clear word that carries the story.
+3. **Red Headline + White Support:** use bright red for the main hook and white for the supporting word or phrase. Keep the red amount controlled so the text remains readable and the hierarchy is obvious.
+
+Keep/change: preserve the white/red contrast, bold typography, and clear hierarchy; change which words receive each color to fit the exact headline and story. The deep navy-blue background is the preferred pairing for this treatment. Do not add yellow or gold to these three text-color options.
 
 ## 3. Subject pillars (provisional working options)
 The reference suggests a two-person story, but the channel's original numbered subject list was not present in the available files. These are practical options inferred from the reference:
