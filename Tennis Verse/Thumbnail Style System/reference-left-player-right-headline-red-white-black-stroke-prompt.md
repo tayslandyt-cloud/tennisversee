@@ -1,105 +1,120 @@
-# TennisVersee Reference Thumbnail Prompt — Exhausted Player + Bold Right-Side Headline
+# TennisVersee Reference Thumbnail Prompt — Left Player + Right Red/White Headline
 
 ## Purpose
 
-Use the supplied thumbnail as a **style reference** for future TennisVersee videos. Preserve its recognizable visual language while changing the player, story evidence, headline, and background details to match each new video.
+This is the default TennisVersee thumbnail format for the current testing run. Use the supplied reference thumbnail as the **visual-style reference**, not as a scene to copy. Preserve the recognizable format while changing the real player, story evidence, headline, and background details for each video.
 
-## Reference composition
+**Format name:** Bold Cinematic Sports Documentary — Left Player / Right Headline.
 
-- **Canvas:** 16:9 YouTube thumbnail.
-- **Left side:** One large, recognizable tennis player as the emotional focal point. In the reference, the player is seated courtside, leaning forward with one hand on his head and looking exhausted or distressed. The body and racket remain visible enough to establish the tennis context.
-- **Right side:** A very large, bold, three-line headline occupying most of the right half.
-- **Behind the player:** A softly blurred, story-relevant tennis setting. The reference uses a blue hard court / stadium and a visible ATP ranking board reading “1,000”.
-- **Visual hierarchy:** Player first, headline second, story clue / ranking board third.
-- **Mood:** High-stakes, dramatic, sports-documentary storytelling. Strong contrast, crisp subject, controlled background blur.
+## Core layout
+
+- **Canvas:** 16:9 YouTube thumbnail (1280 × 720 composition).
+- **LEFT 50–60%:** One large, photorealistic, recognizable main player. The player is the dominant focal point. Prefer a close-up or medium close-up that clearly shows the face and authentic expression. The player must be the correct person from the story.
+- **RIGHT 40–50%:** Oversized, bold, uppercase headline with strong line breaks and clear hierarchy. Leave safe margins and do not let the text cover the player's face.
+- **Background:** A cinematic, high-quality tennis environment relevant to the story: professional stadium, court, empty stands, tunnel, press area, or another verified setting. Make it richer and more story-specific than a generic flat background. Use depth, realistic lighting, controlled blur, and strong subject separation.
+- **Story clue:** Add no more than one or two supporting details, such as empty stadium seating, a tournament sign, scoreboard, ranking board, or a relevant court detail. Any readable numbers or signage must be accurate. Do not invent official text.
+- **Mood:** High-stakes, dramatic, premium sports-documentary storytelling. Keep it believable and editorial rather than cartoonish or cluttered.
 
 ## Exact headline color and outline treatment
 
-Use **red and white letter fills with a thick black stroke**:
+Use **only vivid red and white letter fills** for the main headline:
 
-1. **White words:** Pure or near-pure white fill, surrounded by a thick, clean black outline/stroke. Add a restrained dark shadow only if needed for separation.
-2. **Red emphasis words:** Vivid saturated red fill, surrounded by the same thick black outline/stroke.
-3. **Black outline:** The black stroke is the consistent edge treatment around both the white and red letters. It must be clearly visible against the blue background and prevent the text from blending into the photograph.
-4. **No extra headline colors:** Do not introduce yellow, green, or random accent colors into the main headline.
-5. **Hierarchy:** Use white for the setup/supporting words and red for the strongest emotional or conflict phrase. The exact word allocation changes with the title.
-6. **Typography:** Extra-bold, condensed, slightly italic / forward-leaning uppercase display type. Tight line spacing, large letters, clean kerning, strong black stroke. Keep the words legible at mobile size.
+1. **White words:** Pure or near-pure white fill with a thick, clean black outline.
+2. **Red emphasis words:** Vivid saturated red fill with the same thick black outline.
+3. **Black outline:** Clearly visible around EVERY letter, red and white. Add a restrained dark shadow only if needed.
+4. **Hierarchy:** White sets up the message; red highlights the most emotionally important or curiosity-driving words. Adapt the word allocation to the actual headline.
+5. **Typography:** Extra-bold, condensed, slightly italic / forward-leaning uppercase display type. Tight line spacing, strong kerning, large letters, high mobile readability.
+6. **Optional underline:** A red brushstroke underline may reinforce the final line when it improves the composition. Do not add it automatically.
+7. **No extra headline colors:** Do not introduce yellow, green, gold, or blue into the headline lettering.
 
-The reference example uses “THE OTHER” in white, “SIDE OF” in red, and “TENNIS” in white, all with a thick black outline and subtle dimensional shadow. Do not reuse that exact wording unless it genuinely fits the new video.
+The reference uses “THE OTHER” in white, “SIDE OF” in red, and “TENNIS” in white. Treat this as a color/layout example only; do not reuse its wording unless it fits the new video.
+
+## Player identity and image accuracy — mandatory
+
+- The named main subject must be the actual player central to the video. Do not substitute another tennis player, a generic athlete, or a lookalike.
+- Use an authentic, permitted reference photograph of that exact player whenever available. Preserve recognizable facial features, hair, skin tone, and natural appearance.
+- The player should occupy approximately **50–60% of the thumbnail's visual attention/left-side composition**, not be a small cutout.
+- Choose a genuine expression and pose that suit the story. A serious or focused portrait is acceptable when no authentic shocked/frustrated image is available. Never fabricate an emotion by altering the face.
+- Keep the player clearly recognizable at phone-screen size. Do not hide the face behind text, props, or effects.
 
 ## Reusable image-generation prompt
 
-Create a high-impact 16:9 YouTube thumbnail for the TennisVersee tennis storytelling channel, using the supplied reference image as the visual-style guide, not as a scene to copy.
+Create an actual, finished, photorealistic 16:9 YouTube thumbnail for TennisVersee using the supplied reference thumbnail as a **style reference**.
 
-COMPOSITION:
-Place one large, photorealistic, recognizable tennis player on the LEFT side. Choose the correct player for the video and use a pose and expression that fit the verified story. The player should be prominent, sharply focused, and cropped large enough to read on mobile. Use a story-relevant tennis stadium, court, practice area, or press setting as the background. Include one relevant visual story clue behind or near the subject only when it adds context (for example, a ranking board, scoreboard, trophy, or tournament signage). Keep the background slightly defocused so it does not compete.
+Use the exact named player supplied for this video. The player must be recognizable as that real person; do not use a different player, a generic tennis athlete, or a lookalike. Use the supplied authentic player photograph as the identity reference when provided. Preserve the player's natural facial features and appearance. Make the player the dominant subject on the LEFT, occupying roughly 50–60% of the composition, with a large close-up or medium close-up and a genuine story-appropriate expression.
 
-Place a huge, bold, three-line headline on the RIGHT side. Use the short headline supplied for this video, ideally 2–4 words total. Make the text uppercase, extra-bold, condensed, slightly italic, and highly readable. Use WHITE fill for the setup words and vivid RED fill for the most important emphasis words. Apply a thick BLACK stroke/outline around EVERY letter, both white and red, with only a subtle shadow if necessary. Keep the stroke consistent, clean, and strong. The black outline must be clearly visible around the white letters. Maintain excellent contrast against the deep blue / navy tennis background.
+Build a much stronger, cinematic tennis background that is specific to the story. Use a professional tennis stadium or court with realistic depth, rich deep-blue/navy tones, dramatic but believable lighting, and controlled background blur. Include one relevant story clue only when it adds meaning. For a story about exclusion from tournaments, for example, use empty stadium seats or a deserted tournament environment to communicate absence and isolation. Do not add fake signage, fake ranking boards, or unsupported visual claims.
 
-STYLE:
-Photorealistic sports editorial photography, dramatic but believable lighting, crisp player detail, rich deep-blue tennis environment, restrained background blur, strong separation between player and background, polished high-end YouTube sports-documentary thumbnail. Keep the visual identity consistent with the reference: player on the left, oversized outlined headline on the right, blue tennis setting, red-and-white text.
+On the RIGHT, place the exact supplied headline in huge uppercase, extra-bold, condensed, slightly italic lettering. Use WHITE fill for setup words and vivid RED fill for the key emphasis words. Apply a thick BLACK stroke around every letter, both white and red. Keep line breaks deliberate, spacing tight, and all words readable at mobile size. A restrained red brushstroke underline is allowed when it strengthens the final line. Do not add any other headline colors.
 
-ACCURACY AND CLEAN DESIGN:
-Use the correct real player and a suitable licensed / permitted image reference. Do not invent a result, ranking, injury, emotion, controversy, or event detail. Do not add fake logos, fake sponsor marks, fabricated scoreboard information, or misleading visual evidence. Do not overcrowd the background. No extra people unless the story truly requires them. No unnecessary arrows, circles, frames, badges, or decorative graphics. Preserve the player's natural appearance and equipment.
+Maintain a premium sports-documentary finish: crisp player detail, natural skin texture, cinematic contrast, clean cutout edges, strong player/background separation, and a visually rich but uncluttered stadium environment. The player is the first thing viewers notice; the headline is second; the story clue is third. Keep the player's face and the headline clear of each other.
 
-VIDEO-SPECIFIC INPUTS:
+Do not invent events, rankings, scores, tournament signs, bans, quotes, reactions, or emotions. Do not add unrelated players, fake sponsor logos, random arrows, circles, badges, or decorative clutter. Do not copy the reference thumbnail's actual player or exact scene. Deliver a complete thumbnail, not a thumbnail idea, mockup, placeholder, or generic illustration.
+
+## Video-specific inputs
+
 - Video title: [INSERT TITLE]
 - Verified story angle: [INSERT ONE-SENTENCE STORY]
-- Player / subject: [INSERT CORRECT PLAYER]
-- Thumbnail headline (2–4 words): [INSERT SHORT HEADLINE]
+- Exact main player / subject: [INSERT FULL NAME]
+- Authentic player image reference: [ATTACH / PROVIDE SOURCE IMAGE]
+- Thumbnail headline (2–4 words preferred): [INSERT EXACT WORDING]
 - White words: [INSERT WORDS]
 - Red emphasis words: [INSERT WORDS]
-- Story-specific background clue: [INSERT CLUE OR “NONE”]
+- Story-specific background: [INSERT SPECIFIC ENVIRONMENT]
+- Supporting story clue (0–2): [INSERT CLUE OR “NONE”]
+- Authentic expression / pose: [DESCRIBE SOURCE IMAGE; DO NOT FABRICATE]
 
-## What stays consistent for every video
+## Four thumbnail text pillars
 
-- 16:9 format and the overall TennisVersee sports-documentary look.
-- Large, clear player / subject on the left when this composition fits the story.
-- Large headline on the right when this composition fits the story.
-- Deep blue / navy tennis environment as the preferred background family.
-- Bold uppercase condensed typography.
-- White and vivid red letter fills.
-- Thick black stroke around every headline letter, including white letters.
-- Strong contrast, sharp subject, controlled background blur.
-- One clear focal point and a short headline.
-- Clean, mobile-first readability.
+Choose **one** pillar per thumbnail. These pillars describe the message angle; they are not a requirement to use all four.
+
+1. **Reaction:** Show the emotional response or consequence. Examples: “SHE SNAPPED”, “NOT HAPPY”, “SHE RESPONDED”.
+2. **Power Shift:** Show a change in status, hierarchy, or momentum. Examples: “NEW QUEEN?”, “POWER SHIFT”, “SHE TOOK OVER”.
+3. **Conflict Tension:** Show genuine friction, rivalry, or confrontation. Examples: “COLD WAR”, “THEY CLASHED”, “RIVALRY EXPLODES”.
+4. **Unexpected Consequence:** Reveal a surprising, substantiated outcome or consequence. Examples: “CAN’T EVEN WATCH?!”, “EVERYTHING CHANGED”, “NOBODY EXPECTED THIS”.
+
+Use only wording supported by the script and reliable evidence. The title and thumbnail should complement each other rather than repeat the same information. Keep the headline short; 2–4 words is the normal target, but a slightly longer phrase is acceptable only when it remains instantly readable. Recommend **NO TEXT** if the image tells the story better.
+
+## What stays consistent
+
+- 16:9 format.
+- Correct, recognizable main player as the dominant left-side subject.
+- Large player on the left; oversized headline on the right.
+- Deep-blue / navy cinematic tennis environment.
+- Red-and-white headline fills only.
+- Thick black outline around every headline letter.
+- Extra-bold, condensed, slightly italic uppercase typography.
+- High contrast, clean separation, and mobile-first readability.
+- One clear story hook and minimal supporting elements.
 
 ## What changes for every video
 
-- The actual player, coach, or subject.
-- The pose, expression, outfit, crop, and position as supported by the story and source image.
-- The headline wording and which words are white versus red.
-- The relevant venue, court, stadium, ranking board, scoreboard, trophy, or other contextual clue.
-- The background details and lighting needed to fit the story.
-- Whether this left-subject / right-headline layout is actually the best composition. Use a split-screen or another approved layout only when it communicates the story better.
+- The exact player and authentic source photograph.
+- Genuine pose, expression, outfit, and crop.
+- Headline wording and which words are white versus red.
+- Story-specific venue, background, and visual clue.
+- Lighting emphasis and background details.
+- Optional red underline, only when it improves the design.
 
 ## Quick quality-control checklist
 
-- [ ] Correct, recognizable player / subject.
-- [ ] One main focal point.
-- [ ] Main headline is 2–4 words.
-- [ ] White and red fills only for the main headline.
-- [ ] Thick black outline is visible around white AND red letters.
-- [ ] White/red word allocation creates a clear hierarchy.
-- [ ] Player and headline do not collide or overlap awkwardly.
-- [ ] Background supports the story and stays secondary.
-- [ ] Any ranking, score, tournament, or other clue is accurate.
+- [ ] Correct named player; no substitute or lookalike.
+- [ ] Player is the dominant focal point and occupies roughly 50–60% of the composition.
+- [ ] Face is large, authentic, recognizable, and unobstructed.
+- [ ] Background is cinematic, story-specific, and stronger than a generic flat backdrop.
+- [ ] Headline is short, clear, and placed on the right.
+- [ ] White and vivid red are the only headline fill colors.
+- [ ] Thick black outline is visible around every white and red letter.
+- [ ] Text and player do not collide.
+- [ ] Any venue, score, ranking, signage, or story clue is accurate.
 - [ ] Thumbnail remains readable at small mobile size.
-- [ ] No unnecessary arrows, circles, extra subjects, or decorations.
-- [ ] Title and thumbnail create curiosity without misleading viewers.
-
+- [ ] No unnecessary extra players, arrows, circles, badges, or clutter.
+- [ ] Title and thumbnail create one truthful curiosity gap.
 
 ## 30–40 video commitment — keep this template before switching
 
-Use this exact visual template as the default for approximately **30–40 published TennisVersee videos before considering a major template change**. Do not switch to a different overall thumbnail style after only a handful of uploads.
+Use this exact visual template as the default for approximately **30–40 published TennisVersee videos** before considering a major template change. Do not switch to a different overall thumbnail style after only a handful of uploads.
 
-Across the testing window, keep the core identity stable:
-- Player / main subject on the left when the story supports this layout.
-- Large headline on the right when the layout fits.
-- Deep blue / navy tennis setting.
-- Bold uppercase typography.
-- White and vivid red letter fills.
-- Thick black stroke around every white and red headline letter.
+Across the testing window, keep the core identity stable: large correct player on the left, oversized red/white/black-outlined headline on the right, deep-blue cinematic tennis environment, and bold uppercase typography. Change only the story-specific player, authentic pose/expression, crop, headline, color allocation, and background clue.
 
-Change only what the individual story requires: the player, authentic pose/expression, crop, headline wording, which words are red or white, and the relevant background/story clue. Small refinements are allowed, but do not replace the core template just because one or two thumbnails underperform.
-
-Track CTR and impressions across the run and compare videos in context. After 30–40 uploads, review the accumulated evidence before deciding whether to keep, refine, or replace the template. If one ingredient appears weak, test that ingredient first rather than throwing away the entire visual identity. The 30–40 video window is a testing discipline, not a guarantee of results.
+Track CTR and impressions across the run and compare videos in context. The 30–40 video window is a testing discipline, not a guarantee of results. If one ingredient appears weak, test that ingredient first rather than replacing the entire template.
