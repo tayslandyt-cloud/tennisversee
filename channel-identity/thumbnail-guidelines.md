@@ -6,12 +6,12 @@
 ## Preserve the TennisVersee identity
 Keep the existing thumbnail template, logo placement, typography style, and professional finish consistent across uploads.
 
-- Signature neon tennis yellow: `#CCFF00`
-- Midnight background: `#060B18`
-- Deep court navy: `#0B132B`
-- Card navy: `#111C38`
-- Border navy: `#1E2D54`
-- Supporting blue accent: `#3B82F6`
+- Signature neon tennis yellow: #CCFF00
+- Midnight background: #060B18
+- Deep court navy: #0B132B
+- Card navy: #111C38
+- Border navy: #1E2D54
+- Supporting blue accent: #3B82F6
 
 Change the visual story for each upload, not the channel's branding system.
 
@@ -33,12 +33,12 @@ Choose the one pillar that best fits the story. Do not force all four into one t
 These are creative prompts, not factual claims. Use only wording supported by the story. Recommend **NO TEXT** when text adds no value.
 
 ## The four background color pillars
-Match the background's supporting color to the selected text pillar. These are **story accents**, not four new channel identities: keep midnight/deep navy as the dominant canvas, retain neon tennis yellow (`#CCFF00`) as the signature brand accent, and use the pillar color as a controlled gradient, rim light, arena glow, or background wash. Avoid flat, fully saturated backgrounds.
+Match the background's supporting color to the selected text pillar. These are **story accents**, not four new channel identities: keep midnight/deep navy as the dominant canvas, retain neon tennis yellow (#CCFF00) as the signature brand accent, and use the pillar color as a controlled gradient, rim light, arena glow, or background wash. Avoid flat, fully saturated backgrounds.
 
-1. **Reaction — Crimson / emotional heat:** deep crimson `#7F1D1D` with a restrained brighter red glow `#EF4444`. Use for visible frustration, emotional reaction, pressure, or disappointment.
-2. **Power Shift — Electric blue / authority:** deep blue `#1D4ED8` with supporting blue `#3B82F6`. Use for rankings, changing hierarchy, dominance, momentum, or a new champion.
-3. **Conflict Tension — Violet / rivalry:** deep violet `#581C87` with a restrained purple highlight `#A855F7`. Use for genuine rivalry, friction, opposing sides, or unresolved tension. Add red only when the story supports a heated confrontation.
-4. **Unexpected Consequence — Amber / revelation:** dark amber `#78350F` with a controlled gold highlight `#F59E0B`. Use for surprising developments, costly decisions, twists, or consequences coming to light.
+1. **Reaction — Crimson / emotional heat:** deep crimson #7F1D1D with a restrained brighter red glow #EF4444. Use for visible frustration, emotional reaction, pressure, or disappointment.
+2. **Power Shift — Electric blue / authority:** deep blue #1D4ED8 with supporting blue #3B82F6. Use for rankings, changing hierarchy, dominance, momentum, or a new champion.
+3. **Conflict Tension — Violet / rivalry:** deep violet #581C87 with a restrained purple highlight #A855F7. Use for genuine rivalry, friction, opposing sides, or unresolved tension. Add red only when the story supports a heated confrontation.
+4. **Unexpected Consequence — Amber / revelation:** dark amber #78350F with a controlled gold highlight #F59E0B. Use for surprising developments, costly decisions, twists, or consequences coming to light.
 
 **Selection rules:** choose only the color pillar that matches the story's primary emotional angle; do not combine all four. Keep the player's face and text highly readable, preserve the established template and logo placement, and never let the color imply anger, conflict, danger, or a result that the reporting does not support. If the story does not fit a pillar clearly, use the standard navy background with the neon-yellow brand accent.
 
@@ -81,3 +81,19 @@ The current default production format is **Bold Cinematic Sports Documentary —
 - Keep this core format stable for the planned 30–40 video test window; refine individual ingredients before considering a full template change.
 
 The existing four text-message pillars remain the decision framework: **1. Reaction, 2. Power Shift, 3. Conflict Tension, 4. Unexpected Consequence.** Choose one pillar for each thumbnail. The headline wording should complement the title, not simply repeat it. The red/white/black-outlined treatment is the current preferred text styling for this format. See the full prompt in [Tennis Verse/Thumbnail Style System/reference-left-player-right-headline-red-white-black-stroke-prompt.md](../Tennis%20Verse/Thumbnail%20Style%20System/reference-left-player-right-headline-red-white-black-stroke-prompt.md).
+
+---
+
+## Competitor DNA transfer — footer reference (added without replacing existing rules)
+
+Competitor research is an input to our creative process, not a replacement for this official SOP. Preserve every rule above.
+
+For the WNBA Talks sample, the transferable lessons are emotional clarity, short headline discipline, strong contrast, clear visual hierarchy, and the selective use of genuine supporting evidence. Apply those lessons through the existing TennisVersee identity.
+
+**Always keep:** left-player/right-headline composition; navy-dominant canvas; white setup words + red emphasis words + thick black outline; the four existing text pillars (Reaction, Power Shift, Conflict Tension, Unexpected Consequence); the 2–4-word target; neon tennis-yellow brand accent; one focal point; 1–3 subjects maximum; and the 30–40-video testing discipline.
+
+**Adapt carefully:** use one authentic tennis-specific evidence clue only when it clarifies the story. An inset, frame, arrow, or circle is optional and must have a clear purpose.
+
+**Never import:** competitor-specific wording, exact layouts, white/yellow headline styling, fake documents/messages/screenshots, unsupported quotes or allegations, fabricated emotions, or decorative clutter.
+
+The full competitor comparison sheet is stored at [competitor-thumbnail-dna/wnba-talks/borrowed-vs-kept/README.md](../competitor-thumbnail-dna/wnba-talks/borrowed-vs-kept/README.md). It records what we borrow, what remains TennisVersee, what we adapt, and what we avoid. This footer is a navigation and enforcement reminder; the original thumbnail SOP above remains intact.
