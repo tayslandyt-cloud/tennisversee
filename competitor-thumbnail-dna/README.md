@@ -9,6 +9,8 @@ competitor-thumbnail-dna/
   README.md
   wnba-talks/
     README.md
+    borrowed-vs-kept/
+      README.md
   <competitor-channel-slug>/
     README.md
 ```
@@ -85,3 +87,13 @@ The competitor library informs creative decisions; it does not override TennisVe
 - Sample multiple uploads before describing a channel-wide pattern.
 - Record sample size and confidence. If the channel or video cannot be verified, state that clearly.
 - Keep source links and capture dates so future reviews can update the findings.
+
+## WNBA Talks transfer sheet
+
+The WNBA Talks sample now has a dedicated **borrowed-vs-kept** folder. It documents:
+- What design principles we borrow.
+- Which TennisVersee rules and text pillars remain unchanged.
+- What we adapt for tennis storytelling.
+- What we avoid copying or using because it risks misleading viewers.
+
+Read [wnba-talks/borrowed-vs-kept/README.md](wnba-talks/borrowed-vs-kept/README.md). The official thumbnail SOP also links to this sheet in its footer; all prior SOP sections remain in place.
