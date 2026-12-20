@@ -179,3 +179,51 @@ This section makes the origin and transformation of the ideas explicit. It suppl
 - [ ] Any evidence image is genuine, relevant, and accurate.
 - [ ] No unsupported quote, accusation, result, or emotion is implied.
 - [ ] The finished thumbnail is clearly our own execution.
+
+
+---
+
+## 10. VONDROUSOVA THUMBNAIL REVIEW — NEW EXECUTION RULES FOR NEXT TIME
+
+This section records the refinements established while developing the Marketa Vondrousova four-year-ban thumbnail. Apply these as practical production rules for future TennisVersee thumbnails where the story calls for them. They supplement the brand system above; they do not replace the four text pillars.
+
+### What we settled on
+
+- **Canvas:** Standard horizontal YouTube thumbnail, exactly **1280 × 720 px (16:9)**. Do not make the entire thumbnail square when the request is for a small square inset.
+- **Main composition:** Large, authentic cutout/portrait of the relevant tennis player on the **left**. Use a tennis stadium and court on the **right**.
+- **Storytelling:** Make the player feel visually separated from the tennis world when that is the substantiated story. Empty stadium seating and a large red prohibition symbol can communicate exclusion, provided the symbol does not falsely imply a specific legal restriction.
+- **Inset treatment:** If a supporting detail is needed, use **one small square box with a thick red border**, positioned in an upper or lower corner where it fits without covering the face or headline. The overall canvas stays 16:9. The inset is a supporting visual, not a second main subject.
+- **Headline styling:** Use bold, condensed, uppercase lettering with a **clean black outer stroke and a clear white keyline/edge**, plus strong white and red text fills where appropriate. Keep the text crisp, readable, and high contrast.
+- **Text placement:** Keep the headline large and easy to read at mobile size. Do not let it cover the player's eyes or obscure the key stadium visual.
+- **Background:** Prefer a more compelling, professional tennis environment—recognizable court, stadium seating, lighting, and depth—rather than a flat or generic background.
+
+### What to avoid next time
+
+- **No paint-stroke text banners, brush swashes, paint splatters, or rough red paint strips behind the words.** The user explicitly rejected this treatment.
+- Do not turn the whole thumbnail into a square. Only the optional evidence/detail inset is square; the finished long-form thumbnail remains 1280 × 720.
+- Do not make the inset oversized, place it over the player's face, or let it compete with the headline.
+- Do not use a fake phone screen, invented document, fabricated ruling, or unreadable pseudo-evidence. If an inset depicts evidence, it must be genuine and accurately represented.
+- Do not generate an approximate face and present it as Marketa Vondrousova. Use a permitted, authentic photograph of Marketa as the likeness reference whenever available. If no authentic reference is supplied or available, label the generated face as an approximation and do not claim it is her.
+- Do not fabricate or exaggerate a player's facial expression, emotional state, clothing, or situation. Choose an authentic photo whose expression supports the story.
+- Do not imply that a player is prohibited from attending or watching tournaments unless that exact restriction is verified by reliable reporting or an official source. A playing ban does not automatically establish an attendance ban.
+- Do not crowd the design with multiple insets, arrows, circles, badges, or decorative effects.
+- Do not change the established TennisVersee color and typography system just to imitate the competitor. Keep the design original.
+
+### Production checklist — apply before rendering
+
+- [ ] Is the final long-form canvas exactly 1280 × 720 (16:9)?
+- [ ] Is the main player on the left and the tennis environment on the right?
+- [ ] Is the player's likeness based on an authentic, permitted reference image?
+- [ ] Does the right side clearly show the relevant tennis setting?
+- [ ] Is the red prohibition symbol factually appropriate to the story?
+- [ ] If an inset is used, is it one small red-bordered square in a corner?
+- [ ] Is any inset content genuine, legible enough to identify, and accurately represented?
+- [ ] Does the headline use crisp bold type with black outer stroke and white keyline?
+- [ ] Are the white/red words readable at mobile size?
+- [ ] Are paint-stroke banners and brush effects completely absent?
+- [ ] Is the face unobstructed and the hierarchy clear?
+- [ ] Have all claims implied by the image and text been verified?
+
+### Reusable generation direction
+
+Create an original 1280 × 720 (16:9) TennisVersee thumbnail. Place an authentic, recognizable photograph/cutout of the story's tennis player on the left and a dramatic, relevant tennis stadium/court on the right. Use one large red prohibition symbol only when it accurately communicates the verified story. If a secondary evidence clue is useful, place it inside one small square inset with a thick red border in an open corner; do not make the full canvas square. Use bold condensed uppercase white/red headline text with a clean black outer stroke and white keyline. Keep the composition uncluttered, cinematic, and readable on mobile. **No paint-stroke banners, brush swashes, fake evidence, invented expressions, or unsupported claims.** Preserve TennisVersee's own identity rather than recreating a competitor's finished artwork.
