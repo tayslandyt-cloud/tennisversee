@@ -113,3 +113,69 @@ If the answer is not clear, simplify the text or use no text. Do not borrow the 
 - [ ] Does every arrow, frame, and highlight serve a clear purpose?
 - [ ] Is the thumbnail original rather than a recreation?
 - [ ] Is it clean and readable at mobile size?
+
+
+---
+
+## 9. COMPETITOR SOURCE → WHAT WE BORROWED → WHAT WE CREATED
+
+This section makes the origin and transformation of the ideas explicit. It supplements the sections above; it does not replace or rewrite them.
+
+### Competitor channel
+**Channel name:** WNBA Talks  
+**Channel URL:** https://youtube.com/@wnbatalks1  
+**Reference material:** The two WNBA Talks thumbnail screenshots supplied in this project:
+- **Reference A — “WE RIGGED IT”:** emotional close-up of a basketball player, oversized white/yellow quote-led headline, and a red-framed phone-screen inset.
+- **Reference B — “WE WERE WRONG!”:** two-person sports composition, a framed document inset, and a red curved arrow connecting the evidence clue to the player.
+
+**Scope note:** The channel name and URL are the supplied reference. The documented analysis is based on those two screenshots only; it is not a verified audit of the channel's full upload history or performance analytics.
+
+### Exactly where we borrowed from the competitor
+
+| WNBA Talks reference feature | What we borrowed (the underlying idea) | How TennisVersee uses the idea |
+|---|---|---|
+| Large emotional player close-up (A and B) | Lead with a human face and a story-relevant emotion. | Feature the actual tennis player central to our story, using an authentic, recognizable photograph. |
+| Huge short quote-led headline (A and B) | Use a concise, forceful message that can be read quickly. | Keep our own 2–4-word headline target and select one of our four text pillars. |
+| White/yellow text contrast and black outline (A and B) | Separate headline from the background with strong contrast and heavy edging. | Retain the readability principle, but execute it with our own white text, red emphasis, and thick black outline. |
+| Phone/document inset inside a red frame (A and B) | A small evidence clue can make a story feel specific and create a question. | Use at most one genuine tennis-related evidence clue when it is relevant and accurately represented. |
+| Red arrow in Reference B | A directional cue can explain the relationship between two story elements. | Use a restrained arrow only when the connection is otherwise unclear; it is not a required element. |
+| Face + statement + evidence hierarchy | Organize the thumbnail so the main emotional subject and headline dominate, with evidence supporting them. | Use our own hierarchy: tennis player on the left, headline on the right, optional small evidence clue only if useful. |
+
+### What we deliberately avoided from WNBA Talks
+
+- We did not copy either finished thumbnail or its exact left/right arrangement, crop, phrase, typography treatment, or graphic placement.
+- We did not adopt the competitor's white/yellow headline palette.
+- We did not make a quote or accusation the default text format.
+- We did not copy the exact red inset design, phone/document image, or arrow path.
+- We did not invent a phone message, document, official ruling, statistic, quote, or player reaction.
+- We did not imply a tennis player confessed, admitted wrongdoing, accused someone, or felt a particular emotion without reliable support.
+- We did not add arrows, circles, frames, or evidence panels just to imitate the reference.
+- We did not replace our established TennisVersee thumbnail template with the competitor's format.
+
+### What we did in our own TennisVersee execution
+
+| Design area | Our original TennisVersee execution |
+|---|---|
+| Composition | Bold Cinematic Sports Documentary: main tennis player on the left, headline on the right. |
+| Brand canvas | Midnight/deep navy tennis environment, with our neon tennis-yellow accent retained as a brand color. |
+| Headline colors | White setup words + vivid red emphasis words + thick black outline. |
+| Typography | Our established extra-bold condensed uppercase type treatment. |
+| Headline strategy | One of our four pillars: Reaction, Power Shift, Conflict Tension, or Unexpected Consequence. |
+| Wording | Original tennis-specific wording, normally 2–4 words, complementing rather than repeating the video title. |
+| Subject | The real tennis player, coach, or relevant figure from the story—not the competitor's basketball subjects. |
+| Evidence | Optional, accurate tennis-specific evidence only; no fabricated phone screens, documents, stats, or screenshots. |
+| Overall identity | Our established TennisVersee design language, layout, and branding remain in control. |
+
+### One-line record of the transformation
+
+**WNBA Talks is the inspiration source for the studied principles; TennisVersee is the original execution.** We borrowed emotional clarity, concise headline discipline, contrast, evidence-led curiosity, and visual hierarchy. We kept our own player-left/headline-right layout, navy canvas, white/red/black headline treatment, neon-yellow brand accent, and four text pillars. We avoided copying the competitor's wording, exact artwork, white/yellow styling, evidence graphics, and unsupported story implications.
+
+### Quick attribution and originality check
+
+- [ ] Competitor is correctly named as **WNBA Talks** and source URL is recorded.
+- [ ] Borrowed elements are described as principles, not copied artwork.
+- [ ] The TennisVersee layout and brand colors remain intact.
+- [ ] The headline uses original wording and one of our four text pillars.
+- [ ] Any evidence image is genuine, relevant, and accurate.
+- [ ] No unsupported quote, accusation, result, or emotion is implied.
+- [ ] The finished thumbnail is clearly our own execution.
