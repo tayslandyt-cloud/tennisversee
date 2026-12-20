@@ -32,7 +32,6 @@ Choose the one pillar that best fits the story. Do not force all four into one t
 
 These are creative prompts, not factual claims. Use only wording supported by the story. Recommend **NO TEXT** when text adds no value.
 
-
 ## The four background color pillars
 Match the background's supporting color to the selected text pillar. These are **story accents**, not four new channel identities: keep midnight/deep navy as the dominant canvas, retain neon tennis yellow (`#CCFF00`) as the signature brand accent, and use the pillar color as a controlled gradient, rim light, arena glow, or background wash. Avoid flat, fully saturated backgrounds.
 
@@ -68,3 +67,17 @@ When previous thumbnails are available, compare background, subject arrangement,
 
 ## Rights and accuracy
 Use owned, licensed, or otherwise permitted assets. Avoid fabricated reactions and visual implications unsupported by reporting.
+
+
+## Current preferred thumbnail format — red/white cinematic player-left layout
+
+The current default production format is **Bold Cinematic Sports Documentary — Left Player / Right Headline**. Use a 16:9 canvas, a large and correctly identified main player on the left (roughly 50–60% of the composition), and oversized uppercase headline text on the right. Use a rich, story-specific deep-blue/navy tennis background with cinematic depth and controlled blur.
+
+- Main subject: the actual player central to the story; use an authentic permitted photograph and keep the face recognizable.
+- Headline: white setup words and vivid red emphasis words, with a thick black outline around every letter. Extra-bold, condensed, slightly italic uppercase type.
+- Background: build a more compelling and relevant tennis environment for each story; do not default to a generic stadium when a more specific setting communicates the story.
+- Supporting details: use no more than one or two accurate story clues. Avoid fake signage, rankings, scores, logos, or fabricated emotions.
+- Keep one clear focal point, strong separation, and mobile readability. Do not substitute another player or use a generic lookalike.
+- Keep this core format stable for the planned 30–40 video test window; refine individual ingredients before considering a full template change.
+
+The existing four text-message pillars remain the decision framework: **1. Reaction, 2. Power Shift, 3. Conflict Tension, 4. Unexpected Consequence.** Choose one pillar for each thumbnail. The headline wording should complement the title, not simply repeat it. The red/white/black-outlined treatment is the current preferred text styling for this format. See the full prompt in [Tennis Verse/Thumbnail Style System/reference-left-player-right-headline-red-white-black-stroke-prompt.md](../Tennis%20Verse/Thumbnail%20Style%20System/reference-left-player-right-headline-red-white-black-stroke-prompt.md).
